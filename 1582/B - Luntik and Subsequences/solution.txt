@@ -1,0 +1,7 @@
+t = int(input())
+for _ in range(t):
+    n = int(input())
+    arr = list(map(int,input().split()))
+    ones = arr.count(1)
+    zero = arr.count(0)
+    print(ones * 2**zero)
