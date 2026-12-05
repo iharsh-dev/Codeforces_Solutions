@@ -1,0 +1,13 @@
+t = int(input())
+for _ in range(t):
+    n = int(input())
+    arr = list(map(int,input().split()))
+    if len(arr) == 1:
+        print(0)
+    else:
+        curr = arr[-1] - arr[0]
+        brr = max(min(arr[1:]) - arr[0], max(arr[1:]) - arr[0],arr[-1] - min(arr[:n-1]),arr[-1]-max(arr[:n-1]))
+        crr = float('-inf')
+        for i in range(n-1):
+            crr = max(crr,arr[i] - arr[i+1])
+        print(max(crr,curr,brr))
