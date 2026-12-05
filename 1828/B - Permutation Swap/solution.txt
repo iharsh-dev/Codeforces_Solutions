@@ -1,0 +1,12 @@
+import math
+t = int(input())
+for _ in range(t):
+    n = int(input())
+    arr = list(map(int,input().split()))
+    ans = -1
+    for i in range(n):
+        if ans == -1:
+            ans = abs(arr[i] - i - 1)
+        if arr[i] != i + 1:
+            ans = math.gcd(ans,abs(arr[i] - i - 1))
+    print(ans)
