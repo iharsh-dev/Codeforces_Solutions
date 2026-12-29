@@ -1,0 +1,30 @@
+from collections import Counter
+t = int(input())
+for _ in range(t):
+    s = input()
+    word, target = s.split() 
+    i, j = len(word) - 1, len(target) - 1
+    check = False
+    arr = [0]*(j + 1)
+    while i >= 0 and j >= 0:
+        if word[i] == target[j]:
+            arr[j] = i
+            j-=1
+        i-=1
+        if j < 0:
+            check = True
+    if check:
+        j = 0
+        wor = Counter(word)
+        targ = Counter(target)
+        answer = 'YES'
+        for i in range(len(word)):
+            if j < len(target) and i == arr[j]:
+                if wor[word[i]] != targ[target[j]]:
+                    answer = 'NO'
+                targ[target[j]] -= 1
+                j += 1
+            wor[word[i]] -= 1
+        print(answer)
+    else:
+        print('NO')
