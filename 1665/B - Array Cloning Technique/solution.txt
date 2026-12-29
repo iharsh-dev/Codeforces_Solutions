@@ -1,0 +1,21 @@
+from collections import Counter
+t = int(input())
+for _ in range(t):
+    n = int(input())
+    a = list(map(int,input().split()))
+    a.sort()
+    num = 1
+    leng = 1
+    for i in range(1,n):
+        if a[i - 1] == a[i]:
+            leng+=1
+        else:
+            num = max(num,leng)
+            leng = 1
+    num = max(num,leng)
+    count = 0
+    while num < n:
+        count += (1 + min(num,n - num))
+        num = min(2*num,n)
+    print(count)
+        
