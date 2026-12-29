@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 179 | 21 |
+| 180 | 21 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [Uncategorized](#uncategorized) (8)
+- [Uncategorized](#uncategorized) (9)
 - [binary search](#binary-search) (9)
 - [bitmasks](#bitmasks) (6)
 - [brute force](#brute-force) (40)
@@ -54,6 +54,7 @@
 | 2241D | [An Alternative Way](https://codeforces.com/contest/2241/problem/D) | Unrated | [Python 3](https://github.com/iharsh-dev/Codeforces_Solutions/blob/HEAD/2241/D%20-%20An%20Alternative%20Way/solution.py) |
 | 2301A | [Deletion Game](https://codeforces.com/contest/2301/problem/A) | Unrated | [PyPy 3-64](https://github.com/iharsh-dev/Codeforces_Solutions/blob/HEAD/2301/A%20-%20Deletion%20Game/solution.txt) |
 | 2301B | [Eating Contest](https://codeforces.com/contest/2301/problem/B) | Unrated | [PyPy 3-64](https://github.com/iharsh-dev/Codeforces_Solutions/blob/HEAD/2301/B%20-%20Eating%20Contest/solution.txt) |
+| 2301C | [Learning Bitwise Operations](https://codeforces.com/contest/2301/problem/C) | Unrated | [PyPy 3-64](https://github.com/iharsh-dev/Codeforces_Solutions/blob/HEAD/2301/C%20-%20Learning%20Bitwise%20Operations/solution.txt) |
 
 ### binary search
 
