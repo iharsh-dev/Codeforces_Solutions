@@ -1,0 +1,11 @@
+t = int(input())
+for _ in range(t):
+    n = int(input())
+    k = 1
+    while k*2 <= n - 1:
+        k*=2
+    
+    ans = list(range(k - 1,-1,-1))
+    ans.extend(range(k,n))
+    
+    print(*ans)
